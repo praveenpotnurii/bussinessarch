@@ -1,0 +1,15 @@
+.services-page h1 {
+  margin-bottom: 30px;
+  color: #1F2937;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.page-header h1 {
+  margin-bottom: 0;
+}
